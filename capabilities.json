@@ -1,0 +1,56 @@
+{
+  "dataRoles": [
+    {
+      "displayName": "Row category",
+      "name": "category",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Values",
+      "name": "values",
+      "kind": "Measure"
+    }
+  ],
+  "dataViewMappings": [
+    {
+      "conditions": [{ "category": { "max": 1 } }],
+      "table": {
+        "rows": {
+          "select": [{ "for": { "in": "category" } }, { "for": { "in": "values" } }],
+          "dataReductionAlgorithm": { "window": { "count": 30000 } }
+        }
+      }
+    }
+  ],
+  "objects": {
+    "cellRendering": {
+      "displayName": "Cell rendering",
+      "properties": {
+        "mode": {
+          "displayName": "In-cell visual",
+          "type": {
+            "enumeration": [
+              { "value": "value", "displayName": "Value only" },
+              { "value": "bar", "displayName": "Data bar" },
+              { "value": "bullet", "displayName": "Bullet" },
+              { "value": "sparkline", "displayName": "Sparkline" }
+            ]
+          }
+        },
+        "positiveColor": { "displayName": "Positive color", "type": { "fill": { "solid": { "color": true } } } },
+        "negativeColor": { "displayName": "Negative color", "type": { "fill": { "solid": { "color": true } } } },
+        "showValueLabel": { "displayName": "Show value label", "type": { "bool": true } }
+      }
+    },
+    "grid": {
+      "displayName": "Grid",
+      "properties": {
+        "rowBanding": { "displayName": "Row banding", "type": { "bool": true } },
+        "fontSize": { "displayName": "Text size", "type": { "formatting": { "fontSize": true } } }
+      }
+    }
+  },
+  "supportsHighlight": true,
+  "supportsKeyboardFocus": true,
+  "sorting": { "default": {} }
+}

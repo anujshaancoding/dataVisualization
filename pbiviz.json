@@ -1,0 +1,24 @@
+{
+  "visual": {
+    "name": "powerTable",
+    "displayName": "Power Table",
+    "guid": "powerTable8F2C4A1B6D3E4F0A9C7B",
+    "visualClassName": "PowerTableVisual",
+    "version": "1.0.0.0",
+    "description": "Excel-style matrix with in-cell data bars, bullet and sparkline rendering. Supports selection, cross-filtering and a formatting pane.",
+    "supportUrl": "https://github.com/anujshaancoding",
+    "gitHubUrl": "https://github.com/anujshaancoding/power-table-visual"
+  },
+  "apiVersion": "5.11.0",
+  "author": {
+    "name": "Anuj Kumar",
+    "email": "anujshaan261@gmail.com"
+  },
+  "assets": {
+    "icon": "assets/icon.png"
+  },
+  "style": "style/visual.less",
+  "capabilities": "capabilities.json",
+  "dependencies": null,
+  "stringResources": []
+}

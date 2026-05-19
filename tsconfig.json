@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ES2020",
+    "moduleResolution": "node",
+    "lib": ["ES2020", "DOM"],
+    "strict": true,
+    "sourceMap": true,
+    "skipLibCheck": true,
+    "outDir": "./.tmp/build/",
+    "types": ["powerbi-visuals-api"]
+  },
+  "files": ["src/visual.ts", "src/settings.ts"]
+}
